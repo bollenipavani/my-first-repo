@@ -1,0 +1,7 @@
+# Create .gitignore
+cat > .gitignore << EOF
+*.log
+node_modules/
+.env
+*.tmp
+EOF
